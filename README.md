@@ -10,7 +10,6 @@ as a picture.
 
 - **Bee cards with pictures.** Use `+` / `−` (hold to count fast), or click
   the number and type it.
-- **Never over 55.** The total can't go past the hive's 55 slots.
 - **Always symmetrical.** The left and right sides mirror each other. Bees
   with an odd count put their extra bee in the middle column.
 - **Layout styles.** Choose where the rarest bees go and how bees are grouped.
@@ -19,7 +18,6 @@ as a picture.
 - **Free mode.** Rearrange single cells by hand when you don't want symmetry.
 - **Up to 6 hives**, saved as tabs (main hive, farming hive, dream hive…).
 - **Copy or Save PNG**, at full resolution.
-- **Easy to update.** Add new bees by editing `bees.json`.
 - Everything saves automatically. The window remembers its size and position.
 
 ## Download
