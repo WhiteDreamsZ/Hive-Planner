@@ -1,4 +1,4 @@
-# 🐝 Hive Planner
+Hive Planner
 
 Turn your bee counts into a **symmetrical hive**. Enter how
 many of each bee you own, pick a layout style, and copy or save the result
