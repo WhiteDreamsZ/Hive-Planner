@@ -1,0 +1,8 @@
+{
+  "Rare": ["Bomber", "Calcite", "Cobalt", "Crimsite", "Florist", "Hasty", "Magnetic"],
+  "Epic": ["Fire", "Frosty", "Nimbus", "Snowman", "Wraith"],
+  "Legendary": ["Cometic", "Dragon", "Gardener", "Taro", "Tsunami", "Volcanic"],
+  "Mythic": ["Crystal", "Eclipse", "Ember", "Hydra", "Mirror", "Nebula"],
+  "Exotic": ["Cybernetic", "Infernal", "Leviathan", "Mecha", "Royal", "Techno"],
+  "Special": ["Celestial", "Gummy"]
+}

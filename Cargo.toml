@@ -1,0 +1,23 @@
+[package]
+name = "hive_planner"
+version = "1.2.1"
+edition = "2024"
+
+[dependencies]
+ab_glyph = "0.2"
+arboard = "3"
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts", "x11", "wayland", "persistence"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.15"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+tiny-skia = "0.11"
+
+[build-dependencies]
+embed-resource = "3"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,8 @@
+# Build output
+/target
+
+# Your personal hives and settings
+hive_counts.json
+
+# The ready-made Windows build: attach it to a GitHub Release instead
+*.exe
